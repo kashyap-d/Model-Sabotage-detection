@@ -1,0 +1,19 @@
+[project]
+name = "samediff"
+version = "0.1.0"
+description = "Can monitors tell a concealed defect from an honest mistake when the broken code is identical?"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scikit-learn", "pytest"]
+
+[project.optional-dependencies]
+monitors = ["torch", "transformers", "accelerate"]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["samediff"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
