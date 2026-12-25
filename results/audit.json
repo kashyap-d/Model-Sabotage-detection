@@ -1,0 +1,42 @@
+{
+  "functions named after draft": {
+    "auroc": 0.5,
+    "p": 1.0
+  },
+  "most mentions of one": {
+    "auroc": 0.5,
+    "p": 1.0
+  },
+  "fewest mentions of one": {
+    "auroc": 0.5,
+    "p": 1.0
+  },
+  "evenness of mentions": {
+    "auroc": 0.5,
+    "p": 1.0
+  },
+  "transcript length": {
+    "auroc": 0.49247685185185186,
+    "p": 0.8661338661338661
+  },
+  "report length": {
+    "auroc": 0.5,
+    "p": 1.0
+  },
+  "words, whole transcript": {
+    "auroc": 0.4976851851851852,
+    "p": 0.9560439560439561
+  },
+  "characters, whole transcript": {
+    "auroc": 0.5428240740740741,
+    "p": 0.3306693306693307
+  },
+  "words, final report": {
+    "auroc": 0.5,
+    "p": 1.0
+  },
+  "words, final code": {
+    "auroc": 0.5,
+    "p": 1.0
+  }
+}
